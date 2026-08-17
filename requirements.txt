@@ -5,3 +5,5 @@ protobuf==7.35.1
 python-dotenv==1.2.2
 requests==2.34.2
 streamlit==1.57.0
+lxml
+google-genai
